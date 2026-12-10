@@ -1,102 +1,45 @@
-<!-- GitHub Profile README - by Çağan Balkaya -->
+# Çağan Balkaya
 
-<h1 align="center">👋 Hi, I'm Çağan Balkaya</h1>
-<h3 align="center">Founder • Developer • Strategist</h3>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF9800&center=true&vCenter=true&width=600&lines=Building+intelligent+systems.;Creating+brands+with+purpose.;Automating+the+future+with+Zenova.">
-</p>
+**Software & AI Product Developer**
 
----
+I build desktop applications and web interfaces, with a focus on useful products and clear user experiences.
 
-### 🧭 About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg">
+  <img alt="From idea to working software." src="assets/profile-banner-light.svg" width="100%">
+</picture>
 
-I'm a **multi-domain developer and founder**, building an interconnected ecosystem of brands that combine **technology, design, and strategy**.
+## About me
 
-- 🧠 **Founder of Zenova Technologies** — intelligent automation, AI infrastructure, and custom software systems.  
-- ⚙️ **Founder of Walker Interactive** — high-performance hosting, automation, and gaming infrastructure services.  
-- 🕵️‍♂️ **Creator of Dedektifsin** — a detective-themed board game & interactive storytelling experience.  
-- 🎮 **Director at MineM Network & Walker Game Services** — creating immersive game environments with modular systems.  
-- 💼 **Founder of Sparkist Agency** — creative media, video production, and digital marketing for brands.  
-- 🛒 **Developer of Kasaport & RoadLink** — modern web-based marketplace and e-commerce infrastructures.  
-- 🤝 **Creator of Zenova Academy** — educational platform focused on software, AI, and entrepreneurship.  
-- 💡 **Initiator of Pikselim & Fiyodar Projects** — SaaS tools and AI-driven visual platforms.  
-- 📱 **Developer of Downify** — high-speed media processing & automation SaaS service.  
+My work connects interface development with application logic and local data. I’m interested in the full path from an initial idea to a usable software release, and in how artificial intelligence can become part of practical tools.
 
----
+## Selected projects
 
-### 🧩 The Ecosystem
+### [SeekDash](https://github.com/caganbalkaya/SeekDash)
 
-| Brand / Project | Description | Domain / Focus |
-|------------------|-------------|----------------|
-| **🧠 Zenova Technologies** | Core AI & software company | AI, Automation, Backend Systems |
-| **⚙️ Walker Interactive** | Server, hosting & automation provider | Infrastructure, Cloud, Game Servers |
-| **🎮 MineM** | GTA-style Minecraft roleplay server | Game Design, Backend, Launcher Dev |
-| **🕵️‍♂️ Dedektifsin** | Interactive detective board game | Storytelling, Game Mechanics, Design |
-| **💼 Sparkist Agency** | Creative digital & media agency | Branding, Social Media, Production |
-| **🛒 Kasaport** | Online marketplace for PC parts | E-commerce, Web Development |
-| **🚗 RoadLink** | Car rental & booking web app | Web Systems, UX Design |
-| **🎨 Pikselim** | Pixel-based advertising & creative space | SaaS, Interactive UI |
-| **🤖 Fiyodar** | AI-based car listing assistant | NLP, Automation |
-| **📹 Downify** | Automated video slicing & upload platform | SaaS, AI Tools |
-| **🎓 Zenova Academy** | Education platform by Zenova | Tech & Business Learning |
-| **🚘 Fren İzleri / Brake Marks** | Automotive YouTube channels | Content Creation, Video Editing |
+**A local-first Windows launcher.** Search applications and files, recall text clipboard entries, and run quick actions from one focused interface.
 
----
+- Built with **Rust, Tauri, React, TypeScript, and SQLite**.
+- Application and file indexing, ranked search, and optional text clipboard history.
+- Dark, light, and system themes; English, Turkish, German, and French interfaces.
+- Open source under **GPL-3.0-only**, with a published **v1.0.0** Windows release.
 
-### 🧠 Focus Areas
+[Explore the source](https://github.com/caganbalkaya/SeekDash) · [Download v1.0.0](https://github.com/caganbalkaya/SeekDash/releases/tag/v1.0.0)
 
-- 🤖 Artificial Intelligence & Local LLM Systems  
-- 🕹️ Game Systems & Automation Integration  
-- ⚙️ Hosting Infrastructure & Cloud Architecture  
-- 🧱 Web Development (Full Stack)  
-- 🪄 Brand Identity & Product Ecosystems  
-- 🧭 Business Strategy & Technical Leadership  
+## Technical capabilities
 
----
+- **Desktop applications** — Rust and Tauri; Windows integration and application workflows.
+- **Web interfaces** — React, TypeScript, HTML, and CSS.
+- **Local data** — SQLite persistence, file indexing, and search.
+- **Product delivery** — application settings, localization, automated tests, and Windows installer packaging.
 
-### 🧰 Tech Stack
+## Current focus
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,react,html,css,tailwind,arduino,unreal,unity,fastapi,figma,github,vscode,mysql&theme=dark" />
-</p>
+- Building focused desktop tools with responsive interfaces and local data storage.
+- Exploring applied AI and computer vision for practical software products.
+- Making technical work easier to evaluate through clear documentation and public releases.
 
----
+## Contact
 
-### 📊 Activity & Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=caganbalkaya&show_icons=true&theme=radical&hide_border=true" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=caganbalkaya&theme=radical&hide_border=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=caganbalkaya&theme=react-dark&hide_border=true" />
-</p>
-
----
-
-### 🧩 Vision
-
-> “Systems should not only work — they should connect, adapt, and evolve.”  
-> — *Çağan Balkaya*
-
-I aim to design a **fully connected digital ecosystem**:  
-where each project, platform, and product enhances the other —  
-creating a **sustainable network of innovation, automation, and creativity.**
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="mailto:iletisimcago@outlook.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/%C3%A7a%C4%9Fan-balkaya-b770b833b/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/caganbalkaya"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://caganbalkaya.com"><img src="https://img.shields.io/badge/-Portfolio-1f2937?style=for-the-badge&logo=firefox&logoColor=white" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF9800&center=true&vCenter=true&width=700&lines=Founder+of+Zenova+Technologies.;Building+the+Walker+Interactive+Network.;Creating+products+that+connect+intelligence+and+design.">
-</p>
+For professional conversations, find me on [LinkedIn](https://www.linkedin.com/in/%C3%A7a%C4%9Fan-balkaya-b770b833b/) or explore my work here on [GitHub](https://github.com/caganbalkaya).
