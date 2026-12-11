@@ -65,6 +65,15 @@ My work connects interface development with application logic and local data. I�
 
 [Play in your browser](https://caganbalkaya.github.io/BrickHarbor/) · [Explore the source](https://github.com/caganbalkaya/BrickHarbor) · [Download v1.1.0](https://github.com/caganbalkaya/BrickHarbor/releases/tag/v1.1.0)
 
+### RouletteLab
+
+**A closed-source desktop experiment in screen reading and statistical analysis.** Capture a selected screen region, recognize roulette results, and explore recorded observations locally.
+
+- Built with **Python, PySide6, OpenCV, ONNX Runtime, scikit-learn, and SQLite**.
+- OCR-based result detection, calibrated visual checks, and local observation history.
+- Offline model evaluation against statistical baselines; an experimental analysis tool with no claim of predictive advantage.
+- **Closed source**; source code and datasets are not publicly distributed.
+
 ## Technical capabilities
 
 - **Desktop applications** — Rust and Tauri; Windows integration and application workflows.
