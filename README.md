@@ -47,6 +47,14 @@ My work connects interface development with application logic and local data. I�
 
 [Explore the source](https://github.com/caganbalkaya/PhotoClear) · [Download v1.0.0](https://github.com/caganbalkaya/PhotoClear/releases/tag/v1.0.0)
 
+### IVWeaponWheel
+
+**A radial weapon selector for GTA IV: Complete Edition.** Hold TAB to open the wheel, choose a weapon with the mouse, and release to equip it.
+
+- Built with **C++17, Direct3D 9, and Win32**, packaged as an ASI plugin.
+- Inventory-aware weapon slots, live ammunition counts, and configurable slow motion.
+- Targets **Complete Edition 1.2.0.59**, with an INI-based configuration.
+
 ## Technical capabilities
 
 - **Desktop applications** — Rust and Tauri; Windows integration and application workflows.
