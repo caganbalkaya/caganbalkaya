@@ -27,6 +27,26 @@ My work connects interface development with application logic and local data. I�
 
 [Explore the source](https://github.com/caganbalkaya/SeekDash) · [Download v1.0.0](https://github.com/caganbalkaya/SeekDash/releases/tag/v1.0.0)
 
+### [FileLens](https://github.com/caganbalkaya/FileLens)
+
+**A read-only Windows storage analyzer.** Explore folder sizes, find large files, and identify matching file contents locally.
+
+- Built with **Python and PySide6**.
+- Navigable treemap, file-type breakdowns, SHA-256 duplicate detection, and CSV/JSON exports.
+- **MIT-licensed application code**, with a published **v1.0.0** Windows release.
+
+[Explore the source](https://github.com/caganbalkaya/FileLens) · [Download v1.0.0](https://github.com/caganbalkaya/FileLens/releases/tag/v1.0.0)
+
+### [PhotoClear](https://github.com/caganbalkaya/PhotoClear)
+
+**Offline image metadata cleanup.** Inspect and clean JPEG, PNG, and WebP metadata without recompressing image pixels.
+
+- Built with **Python, PySide6, and Pillow**.
+- Before/after metadata comparison and verified output copies that preserve originals.
+- **MIT-licensed application code**, with a published **v1.0.0** Windows release.
+
+[Explore the source](https://github.com/caganbalkaya/PhotoClear) · [Download v1.0.0](https://github.com/caganbalkaya/PhotoClear/releases/tag/v1.0.0)
+
 ## Technical capabilities
 
 - **Desktop applications** — Rust and Tauri; Windows integration and application workflows.
