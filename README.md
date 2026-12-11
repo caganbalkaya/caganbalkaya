@@ -55,6 +55,16 @@ My work connects interface development with application logic and local data. I�
 - Inventory-aware weapon slots, live ammunition counts, and configurable slow motion.
 - Targets **Complete Edition 1.2.0.59**, with an INI-based configuration.
 
+### [Brick Harbor](https://github.com/caganbalkaya/BrickHarbor)
+
+**A retro arcade brick-breaker for the browser.** Clear three stages with pixel graphics, paddle-angle controls, and optional synthesized sound.
+
+- Built with **TypeScript, Canvas, and Web Audio**, with no runtime framework or game engine.
+- Keyboard, mouse, and touch controls; local high scores and a responsive layout.
+- **MIT-licensed application code**, with a published **v1.1.0** release.
+
+[Play in your browser](https://caganbalkaya.github.io/BrickHarbor/) · [Explore the source](https://github.com/caganbalkaya/BrickHarbor) · [Download v1.1.0](https://github.com/caganbalkaya/BrickHarbor/releases/tag/v1.1.0)
+
 ## Technical capabilities
 
 - **Desktop applications** — Rust and Tauri; Windows integration and application workflows.
